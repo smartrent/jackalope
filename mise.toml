@@ -3,7 +3,7 @@ min_version = { hard = "2026.4.8" }
 
 [tools]
 elixir = "1.19.3-otp-28"
-erlang = "28.1.1"
+erlang = "28.5.0.9"
 
 [settings]
 lockfile = true
